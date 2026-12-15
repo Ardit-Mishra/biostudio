@@ -51,7 +51,10 @@ unknown.
 | Named defect classes | 9/9 |
 | Sealed-order manifest | 17/17 |
 | Construct assembly | 11/11 |
-| Adversarial campaign, 22 operators | 13,883 attempts · 0 false pass · 0 false hold |
+| Adversarial benchmark campaign, 22 operators | 19,823 attempts · 0 false passes · 0 false holds |
+
+A false pass is a corrupted fragment the verifier wrongly released; a false hold is a valid
+fragment it wrongly blocked. Raw counts: [`variant-control-bench/data/campaign.json`](variant-control-bench/data/campaign.json).
 
 The campaign number is falsifiable: two deliberately broken verifier builds ship with
 the bench so you can watch it catch them. One is a real off-by-one the campaign found
