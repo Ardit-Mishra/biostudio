@@ -177,7 +177,7 @@ pure-eval==0.2.3
     # via stack-data
 py3dmol==2.5.5
     # via biostudio (pyproject.toml)
-pyarrow==25.0.1
+pyarrow==26.0.1
     # via streamlit
 pydantic==2.13.5
     # via
